@@ -1,0 +1,2 @@
+- windows pc 에서 visual studio 설치해서 메모리 덤프 확인해 봐야 함.
+- 
