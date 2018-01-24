@@ -1,3 +1,3 @@
-- windows pc 에서 visual studio 설치해서 메모리 덤프 확인해 봐야 함.
-- 교진님 github 계정과 연동해야 함.
+- windows pc 에서 visual studio 설치해서 메모리 덤프를 확인해 볼 필요 있음.
+- 
 - 
